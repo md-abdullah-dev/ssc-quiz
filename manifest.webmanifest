@@ -1,0 +1,27 @@
+{
+ "name": "SSC বাংলা ২য় পত্র কুইজ — ১,৩৮০ বোর্ড MCQ",
+ "short_name": "SSC বাংলা কুইজ",
+ "description": "SSC বাংলা দ্বিতীয় পত্রের ৪৩ পরিচ্ছেদের ১,৩৮০টি বোর্ড MCQ ব্যাখ্যাসহ — অনুশীলন, মডেল টেস্ট, মুখস্থ কার্ড।",
+ "lang": "bn",
+ "start_url": ".",
+ "scope": ".",
+ "id": ".",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#14102e",
+ "theme_color": "#581c87",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
